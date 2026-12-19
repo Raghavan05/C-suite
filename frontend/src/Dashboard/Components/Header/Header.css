@@ -1,0 +1,130 @@
+.header {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-image: linear-gradient(
+      125deg,
+      rgba(26, 22, 62, 0.9),
+      rgba(99, 102, 241, 0.78)
+    ),
+    url("../Assets/Images/welcomebg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 28px 32px;
+  border-radius: 14px;
+  box-shadow: 0 12px 28px rgba(31, 41, 55, 0.14);
+}
+
+.welcome-badge {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+  color: #f5f3ff;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.welcome-message h1 {
+  margin: 0;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+.welcome-message p {
+  color: rgba(248, 250, 252, 0.88);
+  max-width: 520px;
+  margin: 12px 0 20px;
+  font-size: 0.98rem;
+  line-height: 1.55;
+}
+
+.welcome-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.welcome-primary-btn,
+.welcome-secondary-btn {
+  padding: 10px 22px;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.welcome-primary-btn {
+  background: #ffffff;
+  border: 2px solid #ffffff;
+  color: #4f46e5;
+}
+
+.welcome-primary-btn:hover {
+  background: #eef2ff;
+  transform: translateY(-1px);
+}
+
+.welcome-secondary-btn {
+  background: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  color: #ffffff;
+}
+
+.welcome-secondary-btn:hover {
+  background: rgba(255, 255, 255, 0.16);
+  transform: translateY(-1px);
+}
+
+.calendar {
+  width: 300px;
+}
+
+@media (max-width: 1125px) {
+  .welcome-message h1 {
+    font-size: 1.6rem;
+  }
+
+  .welcome-message p {
+    margin: 8px 0px;
+    font-size: 0.8rem;
+  }
+
+  .welcome-message button {
+    padding: 10px 15px;
+    border-radius: 7px;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 835px) {
+  .header {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .welcome-message h1 {
+    font-size: 0.85rem;
+  }
+
+  .welcome-message p {
+    width: 80%;
+    margin: 8px 0px;
+    font-size: 0.6rem;
+  }
+
+  .welcome-message button {
+    padding: 5px 10px;
+    border-radius: 7px;
+    margin-top: 3px;
+    font-size: 0.6rem;
+  }
+}
