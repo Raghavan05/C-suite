@@ -7,9 +7,10 @@ const cors = require('cors');
 
 const PORT = process.env.PORT || 5000;
 const HOST = process.env.HOST || '0.0.0.0';
-const connectionString =
-  process.env.MONGODB_URI ||
-  "mongodb+srv://sarandatabase:saran%40143@mycluster.zm3yrdt.mongodb.net/demo?retryWrites=true&w=majority&appName=MyCluster";
+const rawMongoUri = (process.env.MONGODB_URI || '').trim().replace(/^["']|["']$/g, '');
+const connectionString = /^mongodb(\+srv)?:\/\//.test(rawMongoUri)
+  ? rawMongoUri
+  : "mongodb+srv://sarandatabase:saran%40143@mycluster.zm3yrdt.mongodb.net/demo?retryWrites=true&w=majority&appName=MyCluster";
 const app = express();
 
 // Trust reverse proxy headers (Nginx / HTTPS)
